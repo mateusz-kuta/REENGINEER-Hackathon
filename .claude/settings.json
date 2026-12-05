@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test)",
+      "Bash(python golden-tests/scripts/diff_csv.py:*)"
+    ],
+    "deny": [
+      "Edit(legacy-java/**)",
+      "Write(legacy-java/**)",
+      "Edit(golden-tests/expected-csv/**)",
+      "Write(golden-tests/expected-csv/**)",
+      "Edit(golden-tests/inputs/**)",
+      "Write(golden-tests/inputs/**)"
+    ]
+  }
+}
