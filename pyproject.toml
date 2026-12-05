@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plengine"
+version = "0.1.0"
+description = "Silnik harmonogramu odtwarzający zachowanie ProjectLibre 1.9.8 (import MSPDI, CPM, kalendarze, koszty, eksport CSV)"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+plengine = "plengine.cli:main"
+
+[tool.setuptools]
+packages = ["plengine"]

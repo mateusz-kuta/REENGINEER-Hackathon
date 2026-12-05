@@ -1,0 +1,9 @@
+﻿id;wbs;nazwa;poziom;sumaryczne;kamien_milowy;czas_trwania_dni;start;koniec;krytyczne;poprzedniki;ograniczenie;zasoby;praca_h;koszt
+1;1;Analiza wymagań;1;False;False;5.0;2026-03-02 08:00;2026-03-06 17:00;True;;;;0;0
+2;2;Projekt architektury;1;False;False;3.0;2026-03-09 08:00;2026-03-11 17:00;True;1;;;0;0
+3;3;Przygotowanie środowiska;1;False;False;2.0;2026-03-10 08:00;2026-03-11 17:00;False;2SS+1d;;;0;0
+4;4;Implementacja backendu;1;False;False;8.0;2026-03-12 08:00;2026-03-23 17:00;True;2;;;0;0
+5;5;Implementacja frontendu;1;False;False;6.0;2026-03-16 08:00;2026-03-23 17:00;False;4SS+2d;;;0;0
+6;6;Testy integracyjne;1;False;False;4.0;2026-03-24 08:00;2026-03-27 17:00;True;"4;5FF+1d";;;0;0
+7;7;Szkolenie użytkowników;1;False;False;2.0;2026-03-16 08:00;2026-03-17 17:00;False;3FS+2d;;;0;0
+8;8;Go-live;1;False;True;0.0;2026-03-27 17:00;2026-03-27 17:00;True;"6;7";;;0;0

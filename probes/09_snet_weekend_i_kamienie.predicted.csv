@@ -1,0 +1,6 @@
+﻿id;wbs;nazwa;poziom;sumaryczne;kamien_milowy;czas_trwania_dni;start;koniec;krytyczne;poprzedniki;ograniczenie;zasoby;praca_h;koszt
+1;1;A 1d SNET sob 07.03 10:00;1;False;False;1.0;2026-03-07 10:00;2026-03-09 17:00;True;;SNET 2026-03-07;;0;0
+2;2;K kamień SNET sob 10:00;1;False;True;0.0;2026-03-07 10:00;2026-03-09 17:00;True;;SNET 2026-03-07;;0;0
+3;3;B 1d;1;False;False;1.0;2026-03-02 08:00;2026-03-02 17:00;False;;;;0;0
+4;4;K po B (pon 17:00);1;False;True;0.0;2026-03-02 17:00;2026-03-02 17:00;False;3;;;0;0
+5;5;C po kamieniu;1;False;False;1.0;2026-03-03 08:00;2026-03-03 17:00;False;4;;;0;0

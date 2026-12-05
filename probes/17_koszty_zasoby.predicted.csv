@@ -1,0 +1,5 @@
+﻿id;wbs;nazwa;poziom;sumaryczne;kamien_milowy;czas_trwania_dni;start;koniec;krytyczne;poprzedniki;ograniczenie;zasoby;praca_h;koszt
+1;1;8h, Programista 100%;1;False;False;1.0;2026-03-02 08:00;2026-03-02 17:00;False;;;Programista[100%];8.0;850.0
+2;2;8h, materiał x3;1;False;False;1.0;2026-03-02 08:00;2026-03-02 17:00;False;;;Cegła (materiał)[300%];0;75.0
+3;3;16h, koszt stały 500, Programista 50%;1;False;False;2.0;2026-03-02 08:00;2026-03-03 17:00;True;;;Programista[50%];8.0;1325.0
+4;4;8h, Programista + materiał;1;False;False;1.0;2026-03-02 08:00;2026-03-02 17:00;False;;;"Programista[100%];Cegła (materiał)[200%]";8.0;900.0

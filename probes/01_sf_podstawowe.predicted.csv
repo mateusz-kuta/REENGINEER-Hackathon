@@ -1,0 +1,5 @@
+﻿id;wbs;nazwa;poziom;sumaryczne;kamien_milowy;czas_trwania_dni;start;koniec;krytyczne;poprzedniki;ograniczenie;zasoby;praca_h;koszt
+1;1;Poprzednik 3d;1;False;False;3.0;2026-03-02 08:00;2026-03-04 17:00;False;;;;0;0
+2;2;Następnik SF+0;1;False;False;2.0;2026-02-26 08:00;2026-02-27 17:00;False;1SF;;;0;0
+3;3;Poprzednik 3d (b);1;False;False;3.0;2026-03-02 08:00;2026-03-04 17:00;False;;;;0;0
+4;4;Następnik SF+1d;1;False;False;2.0;2026-02-27 08:00;2026-03-02 17:00;False;3SF+1d;;;0;0

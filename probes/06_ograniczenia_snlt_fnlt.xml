@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project xmlns="http://schemas.microsoft.com/project">
+<Name>ograniczenia_snlt_fnlt</Name><Title>ograniczenia_snlt_fnlt</Title><ScheduleFromStart>1</ScheduleFromStart>
+<StartDate>2026-03-02T08:00:00</StartDate>
+<DefaultStartTime>08:00:00</DefaultStartTime><DefaultFinishTime>17:00:00</DefaultFinishTime>
+<MinutesPerDay>480</MinutesPerDay><MinutesPerWeek>2400</MinutesPerWeek><DaysPerMonth>20</DaysPerMonth>
+<CalendarUID>1</CalendarUID><Calendars>
+<Calendar><UID>1</UID><Name>Standard</Name><IsBaseCalendar>1</IsBaseCalendar><BaseCalendarUID>-1</BaseCalendarUID><WeekDays><WeekDay><DayType>1</DayType><DayWorking>0</DayWorking></WeekDay><WeekDay><DayType>2</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>3</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>4</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>5</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>6</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>7</DayType><DayWorking>0</DayWorking></WeekDay></WeekDays></Calendar>
+</Calendars><Tasks>
+<Task><UID>1</UID><ID>1</ID><Name>A 3d</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT24H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+</Task>
+<Task><UID>2</UID><ID>2</ID><Name>B SNLT pt 13.03 (później)</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>5</ConstraintType>
+<ConstraintDate>2026-03-13T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>1</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>3</UID><ID>3</ID><Name>C SNLT wt 03.03 (wcześniej niż powiązanie)</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>5</ConstraintType>
+<ConstraintDate>2026-03-03T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>1</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>4</UID><ID>4</ID><Name>A2 3d</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT24H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+</Task>
+<Task><UID>5</UID><ID>5</ID><Name>D FNLT pt 13.03 (później)</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>7</ConstraintType>
+<ConstraintDate>2026-03-13T17:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>4</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>6</UID><ID>6</ID><Name>E FNLT wt 03.03 17:00 (wcześniej)</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>7</ConstraintType>
+<ConstraintDate>2026-03-03T17:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>4</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+</Tasks><Resources>
+</Resources><Assignments>
+</Assignments></Project>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project xmlns="http://schemas.microsoft.com/project">
+<Name>Migracja systemu magazynowego</Name><Title>Migracja systemu magazynowego</Title>
+<ScheduleFromStart>1</ScheduleFromStart><StartDate>2026-03-23T08:00:00</StartDate>
+<DefaultStartTime>08:00:00</DefaultStartTime><DefaultFinishTime>17:00:00</DefaultFinishTime>
+<MinutesPerDay>480</MinutesPerDay><MinutesPerWeek>2400</MinutesPerWeek><DaysPerMonth>20</DaysPerMonth>
+<CalendarUID>1</CalendarUID><CurrencySymbol>zł</CurrencySymbol><CurrencyCode>PLN</CurrencyCode>
+<Calendars><Calendar><UID>1</UID><Name>Standard</Name><IsBaseCalendar>1</IsBaseCalendar><WeekDays>
+<WeekDay><DayType>1</DayType><DayWorking>0</DayWorking></WeekDay>
+<WeekDay><DayType>2</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>3</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>4</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>5</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>6</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay>
+<WeekDay><DayType>7</DayType><DayWorking>0</DayWorking></WeekDay>
+<WeekDay><DayType>0</DayType><DayWorking>0</DayWorking><TimePeriod><FromDate>2026-04-06T00:00:00</FromDate><ToDate>2026-04-06T23:59:00</ToDate></TimePeriod></WeekDay>
+<WeekDay><DayType>0</DayType><DayWorking>0</DayWorking><TimePeriod><FromDate>2026-05-01T00:00:00</FromDate><ToDate>2026-05-01T23:59:00</ToDate></TimePeriod></WeekDay>
+<WeekDay><DayType>0</DayType><DayWorking>0</DayWorking><TimePeriod><FromDate>2026-06-04T00:00:00</FromDate><ToDate>2026-06-04T23:59:00</ToDate></TimePeriod></WeekDay>
+</WeekDays></Calendar>
+</Calendars><Tasks>
+<Task><UID>1</UID><ID>1</ID><Name>Faza 1: Analiza</Name><OutlineLevel>1</OutlineLevel>
+<Summary>1</Summary>
+</Task>
+<Task><UID>2</UID><ID>2</ID><Name>Warsztaty z klientem</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT32H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+</Task>
+<Task><UID>3</UID><ID>3</ID><Name>Specyfikacja wymagań</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT48H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>2</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>4</UID><ID>4</ID><Name>Akceptacja specyfikacji</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT0H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>1</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>3</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>5</UID><ID>5</ID><Name>Faza 2: Realizacja</Name><OutlineLevel>1</OutlineLevel>
+<Summary>1</Summary>
+</Task>
+<Task><UID>6</UID><ID>6</ID><Name>Model danych</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT40H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>4</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>7</UID><ID>7</ID><Name>Skrypty migracji danych</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT80H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>6</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>8</UID><ID>8</ID><Name>Moduł przyjęć</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT64H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>6</PredecessorUID><Type>3</Type><LinkLag>14400</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>9</UID><ID>9</ID><Name>Moduł wydań</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT64H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>8</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>10</UID><ID>10</ID><Name>Integracja z ERP</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT48H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>4</ConstraintType><ConstraintDate>2026-05-04T08:00:00</ConstraintDate>
+<PredecessorLink><PredecessorUID>6</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>11</UID><ID>11</ID><Name>Faza 3: Testy i wdrożenie</Name><OutlineLevel>1</OutlineLevel>
+<Summary>1</Summary>
+</Task>
+<Task><UID>12</UID><ID>12</ID><Name>Testy systemowe</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT56H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>7</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>9</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>10</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>13</UID><ID>13</ID><Name>Dokumentacja użytkownika</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT40H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>12</PredecessorUID><Type>3</Type><LinkLag>9600</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>14</UID><ID>14</ID><Name>Migracja produkcyjna</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>12</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+<Task><UID>15</UID><ID>15</ID><Name>Odbiór końcowy</Name><OutlineLevel>2</OutlineLevel>
+<Duration>PT0H0M0S</Duration><DurationFormat>7</DurationFormat><Milestone>1</Milestone>
+<ConstraintType>0</ConstraintType>
+<PredecessorLink><PredecessorUID>13</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+<PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type><LinkLag>0</LinkLag><LagFormat>7</LagFormat></PredecessorLink>
+</Task>
+</Tasks><Resources>
+<Resource><UID>1</UID><ID>1</ID><Name>Analityk</Name><Type>1</Type><MaxUnits>1</MaxUnits><StandardRate>150</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+<Resource><UID>2</UID><ID>2</ID><Name>Programista A</Name><Type>1</Type><MaxUnits>1</MaxUnits><StandardRate>120</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+<Resource><UID>3</UID><ID>3</ID><Name>Programista B</Name><Type>1</Type><MaxUnits>1</MaxUnits><StandardRate>120</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+<Resource><UID>4</UID><ID>4</ID><Name>Tester</Name><Type>1</Type><MaxUnits>1</MaxUnits><StandardRate>90</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+<Resource><UID>5</UID><ID>5</ID><Name>Kierownik projektu</Name><Type>1</Type><MaxUnits>1</MaxUnits><StandardRate>180</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+</Resources><Assignments>
+<Assignment><UID>1</UID><TaskUID>2</TaskUID><ResourceUID>1</ResourceUID><Units>1.0</Units><Work>PT32H0M0S</Work></Assignment>
+<Assignment><UID>2</UID><TaskUID>2</TaskUID><ResourceUID>5</ResourceUID><Units>0.5</Units><Work>PT16H0M0S</Work></Assignment>
+<Assignment><UID>3</UID><TaskUID>3</TaskUID><ResourceUID>1</ResourceUID><Units>1.0</Units><Work>PT48H0M0S</Work></Assignment>
+<Assignment><UID>4</UID><TaskUID>12</TaskUID><ResourceUID>4</ResourceUID><Units>1.0</Units><Work>PT56H0M0S</Work></Assignment>
+<Assignment><UID>5</UID><TaskUID>12</TaskUID><ResourceUID>2</ResourceUID><Units>0.5</Units><Work>PT28H0M0S</Work></Assignment>
+<Assignment><UID>6</UID><TaskUID>13</TaskUID><ResourceUID>1</ResourceUID><Units>0.5</Units><Work>PT20H0M0S</Work></Assignment>
+<Assignment><UID>7</UID><TaskUID>14</TaskUID><ResourceUID>3</ResourceUID><Units>1.0</Units><Work>PT16H0M0S</Work></Assignment>
+<Assignment><UID>8</UID><TaskUID>14</TaskUID><ResourceUID>5</ResourceUID><Units>1.0</Units><Work>PT16H0M0S</Work></Assignment>
+</Assignments></Project>

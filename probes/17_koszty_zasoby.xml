@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project xmlns="http://schemas.microsoft.com/project">
+<Name>koszty_zasoby</Name><Title>koszty_zasoby</Title><ScheduleFromStart>1</ScheduleFromStart>
+<StartDate>2026-03-02T08:00:00</StartDate>
+<DefaultStartTime>08:00:00</DefaultStartTime><DefaultFinishTime>17:00:00</DefaultFinishTime>
+<MinutesPerDay>480</MinutesPerDay><MinutesPerWeek>2400</MinutesPerWeek><DaysPerMonth>20</DaysPerMonth>
+<CalendarUID>1</CalendarUID><Calendars>
+<Calendar><UID>1</UID><Name>Standard</Name><IsBaseCalendar>1</IsBaseCalendar><BaseCalendarUID>-1</BaseCalendarUID><WeekDays><WeekDay><DayType>1</DayType><DayWorking>0</DayWorking></WeekDay><WeekDay><DayType>2</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>3</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>4</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>5</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>6</DayType><DayWorking>1</DayWorking><WorkingTimes><WorkingTime><FromTime>08:00:00</FromTime><ToTime>12:00:00</ToTime></WorkingTime><WorkingTime><FromTime>13:00:00</FromTime><ToTime>17:00:00</ToTime></WorkingTime></WorkingTimes></WeekDay><WeekDay><DayType>7</DayType><DayWorking>0</DayWorking></WeekDay></WeekDays></Calendar>
+</Calendars><Tasks>
+<Task><UID>1</UID><ID>1</ID><Name>8h, Programista 100%</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+</Task>
+<Task><UID>2</UID><ID>2</ID><Name>8h, materiał x3</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+</Task>
+<Task><UID>3</UID><ID>3</ID><Name>16h, koszt stały 500, Programista 50%</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT16H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+<FixedCost>500.0</FixedCost>
+</Task>
+<Task><UID>4</UID><ID>4</ID><Name>8h, Programista + materiał</Name><OutlineLevel>1</OutlineLevel>
+<Duration>PT8H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Milestone>0</Milestone>
+<ConstraintType>0</ConstraintType>
+</Task>
+</Tasks><Resources>
+<Resource><UID>1</UID><Name>Programista</Name><Type>1</Type><StandardRate>100.0</StandardRate><StandardRateFormat>2</StandardRateFormat><CostPerUse>50.0</CostPerUse></Resource>
+<Resource><UID>2</UID><Name>Cegła (materiał)</Name><Type>0</Type><StandardRate>20.0</StandardRate><StandardRateFormat>2</StandardRateFormat><CostPerUse>5.0</CostPerUse></Resource>
+</Resources><Assignments>
+<Assignment><UID>1</UID><TaskUID>1</TaskUID><ResourceUID>1</ResourceUID><Units>1.0</Units></Assignment>
+<Assignment><UID>2</UID><TaskUID>2</TaskUID><ResourceUID>2</ResourceUID><Units>3.0</Units></Assignment>
+<Assignment><UID>3</UID><TaskUID>3</TaskUID><ResourceUID>1</ResourceUID><Units>0.5</Units></Assignment>
+<Assignment><UID>4</UID><TaskUID>4</TaskUID><ResourceUID>1</ResourceUID><Units>1.0</Units></Assignment>
+<Assignment><UID>5</UID><TaskUID>4</TaskUID><ResourceUID>2</ResourceUID><Units>2.0</Units></Assignment>
+</Assignments></Project>

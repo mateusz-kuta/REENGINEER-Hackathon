@@ -1,0 +1,3 @@
+﻿id;wbs;nazwa;poziom;sumaryczne;kamien_milowy;czas_trwania_dni;start;koniec;krytyczne;poprzedniki;ograniczenie;zasoby;praca_h;koszt
+1;1;Podsumowanie (1 świąt);1;True;False;37.5;2026-03-02 08:00;2026-04-23 13:00;True;;;;0;0
+2;1.1;Zadanie 300h (7,5 tyg.);2;False;False;37.5;2026-03-02 08:00;2026-04-23 13:00;True;;;;0;0

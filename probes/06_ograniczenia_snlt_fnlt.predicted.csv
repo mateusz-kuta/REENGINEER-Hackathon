@@ -1,0 +1,7 @@
+﻿id;wbs;nazwa;poziom;sumaryczne;kamien_milowy;czas_trwania_dni;start;koniec;krytyczne;poprzedniki;ograniczenie;zasoby;praca_h;koszt
+1;1;A 3d;1;False;False;3.0;2026-03-02 08:00;2026-03-04 17:00;True;;;;0;0
+2;2;B SNLT pt 13.03 (później);1;False;False;1.0;2026-03-05 08:00;2026-03-05 17:00;True;1;SNLT 2026-03-13;;0;0
+3;3;C SNLT wt 03.03 (wcześniej niż powiązanie);1;False;False;1.0;2026-03-03 08:00;2026-03-03 17:00;True;1;SNLT 2026-03-03;;0;0
+4;4;A2 3d;1;False;False;3.0;2026-03-02 08:00;2026-03-04 17:00;True;;;;0;0
+5;5;D FNLT pt 13.03 (później);1;False;False;1.0;2026-03-05 08:00;2026-03-05 17:00;True;4;FNLT 2026-03-13;;0;0
+6;6;E FNLT wt 03.03 17:00 (wcześniej);1;False;False;1.0;2026-03-03 08:00;2026-03-03 17:00;True;4;FNLT 2026-03-03;;0;0

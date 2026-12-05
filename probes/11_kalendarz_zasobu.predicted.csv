@@ -1,0 +1,4 @@
+﻿id;wbs;nazwa;poziom;sumaryczne;kamien_milowy;czas_trwania_dni;start;koniec;krytyczne;poprzedniki;ograniczenie;zasoby;praca_h;koszt
+1;1;Bez kalendarza, z zasobem;1;False;False;3.0;2026-03-02 08:00;2026-03-05 17:00;True;;;Anna[100%];24.0;2400.0
+2;2;Własny kalendarz + zasób;1;False;False;3.0;2026-03-02 08:00;2026-03-05 17:00;True;;;Anna[100%];24.0;2400.0
+3;3;Kontrola bez zasobu;1;False;False;3.0;2026-03-02 08:00;2026-03-04 17:00;False;;;;0;0
